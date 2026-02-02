@@ -1,4 +1,4 @@
-# Task 4 – Setup and Use a Firewall on Linux (UFW)
+#  Setup and Use a Firewall on Linux (UFW)
 
 ## 🎯 Objective
 Configure and test basic firewall rules on Kali Linux using UFW (Uncomplicated Firewall).  
